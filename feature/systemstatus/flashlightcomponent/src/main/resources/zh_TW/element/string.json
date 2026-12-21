@@ -1,0 +1,25 @@
+{
+    "string":[
+        {
+            "name":"control_center_complex_toggle_flashlight_title",
+            "value":"手電筒",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"flashlight_on_ntf_content",
+            "value":"手電筒已啟用",
+            "attr":{
+                "priority":"LT"
+            }
+        },
+        {
+            "name": "ic_tools_disable_battery_low",
+            "value": "電池電量太低，無法開啟手電筒",
+            "attr": {
+                "priority": "translate"
+            }
+        }
+]
+}

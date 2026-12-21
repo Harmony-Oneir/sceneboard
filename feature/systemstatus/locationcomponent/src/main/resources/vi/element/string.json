@@ -1,0 +1,25 @@
+{
+    "string":[
+        {
+            "name":"control_center_complex_toggle_location_title",
+            "value":"Vị trí",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"accessibility_status_bar_location",
+            "value":"Ứng dụng đã gửi một yêu cầu vị trí hợp lệ",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name": "control_center_super_privacy_for_location_toggle",
+            "value": "Đã chặn quyền truy cập vị trí. Trước tiên hãy tắt chế độ Siêu riêng tư.",
+            "attr": {
+                "priority": "translate"
+            }
+        }
+]
+}

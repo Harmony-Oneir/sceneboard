@@ -1,0 +1,25 @@
+{
+    "string":[
+        {
+            "name":"control_center_complex_toggle_flashlight_title",
+            "value":"གློག་སྒྲོན།",
+            "attr":{
+                "priority":"LT"
+            }
+        },
+        {
+            "name":"flashlight_on_ntf_content",
+            "value":"གློག་སྒྲོན་ཁ་ཕྱེ་ཟིན།",
+            "attr":{
+                "priority":"LT"
+            }
+        },
+        {
+            "name": "ic_tools_disable_battery_low",
+            "value": "གློག་ཚད་དམའ་དྲགས་པས། གློག་སྒྲོན་ཁ་འབྱེད་མི་ཐུབ།",
+            "attr": {
+                "priority": "translate"
+            }
+        }
+]
+}

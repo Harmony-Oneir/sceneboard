@@ -1,0 +1,25 @@
+{
+    "string":[
+        {
+            "name":"control_center_complex_toggle_flashlight_title",
+            "value":"손전등",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"flashlight_on_ntf_content",
+            "value":"손전등 켜짐",
+            "attr":{
+                "priority":"LT"
+            }
+        },
+        {
+            "name": "ic_tools_disable_battery_low",
+            "value": "배터리가 부족하여 손전등을 켤 수 없습니다.",
+            "attr": {
+                "priority": "translate"
+            }
+        }
+]
+}

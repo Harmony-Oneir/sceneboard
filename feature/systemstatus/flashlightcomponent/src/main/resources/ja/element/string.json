@@ -1,0 +1,25 @@
+{
+    "string":[
+        {
+            "name":"flashlight_on_ntf_content",
+            "value":"懐中電灯がオン",
+            "attr":{
+                "priority":"LT"
+            }
+        },
+        {
+            "name":"control_center_complex_toggle_flashlight_title",
+            "value":"懐中電灯",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name": "ic_tools_disable_battery_low",
+            "value": "バッテリー残量が少ないため懐中電灯を点灯できません。",
+            "attr": {
+                "priority": "translate"
+            }
+        }
+]
+}

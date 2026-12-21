@@ -1,0 +1,25 @@
+{
+    "string":[
+        {
+            "name":"control_center_complex_toggle_location_title",
+            "value":"Ubicación",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"accessibility_status_bar_location",
+            "value":"La aplicación ha enviado una solicitud de ubicación válida",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name": "control_center_super_privacy_for_location_toggle",
+            "value": "Acceso a la ubicación bloqueado. Primero deshabilita Superprivacidad.",
+            "attr": {
+                "priority": "translate"
+            }
+        }
+]
+}

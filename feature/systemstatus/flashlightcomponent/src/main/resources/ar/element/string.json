@@ -1,0 +1,25 @@
+{
+    "string":[
+        {
+            "name":"flashlight_on_ntf_content",
+            "value":"المصباح مشغّل.",
+            "attr":{
+                "priority":"LT"
+            }
+        },
+        {
+            "name":"control_center_complex_toggle_flashlight_title",
+            "value":"المصباح",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name": "ic_tools_disable_battery_low",
+            "value": "تعذر تشغيل الفلاش. البطارية منخفضة للغاية.",
+            "attr": {
+                "priority": "translate"
+            }
+        }
+]
+}

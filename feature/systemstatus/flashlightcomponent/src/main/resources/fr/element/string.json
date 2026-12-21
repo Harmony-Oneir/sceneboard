@@ -1,0 +1,25 @@
+{
+    "string":[
+        {
+            "name":"flashlight_on_ntf_content",
+            "value":"La lampe-torche est allumée",
+            "attr":{
+                "priority":"LT"
+            }
+        },
+        {
+            "name":"control_center_complex_toggle_flashlight_title",
+            "value":"Lampe-torche",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name": "ic_tools_disable_battery_low",
+            "value": "Batterie trop faible pour allumer la lampe-torche.",
+            "attr": {
+                "priority": "translate"
+            }
+        }
+]
+}

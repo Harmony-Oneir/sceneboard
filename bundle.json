@@ -1,0 +1,38 @@
+{
+  "name": "@ohos/window_scene_board",
+  "description": "SceneBoard",
+  "version": "3.1",
+  "license": "Apache License 2.0",
+  "publishAs": "code-segment",
+  "segment": {
+    "destPath": "//applications/standard/window_scene_board"
+  },
+  "dirs": {},
+  "scripts": {},
+  "component": {
+    "name": "window_scene_board",
+    "subsystem": "applications",
+    "syscap": [],
+    "features": [
+      "window_scene_board_feature_product"
+    ],
+    "adapted_system_type": [
+      "standard"
+    ],
+    "rom": "10000KB",
+    "ram": "10000KB",
+    "deps": {
+      "components": [
+        "ace_engine"
+      ],
+      "third_party": []
+    },
+    "build": {
+      "sub_component": [
+        "//applications/standard/window_scene_board:SceneBoard"
+      ],
+      "inner_kits": [],
+      "test": []
+    }
+  }
+}

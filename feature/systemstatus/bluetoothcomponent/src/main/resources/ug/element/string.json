@@ -1,0 +1,47 @@
+﻿{
+    "string":[
+        {
+            "name":"control_center_complex_toggle_bluetooth_title",
+            "value":"كۆكچىش",
+            "attr":{
+                "priority":"LT"
+            }
+        },
+        {
+            "name":"accessibility_status_bar_bluetooth_open",
+            "value":"كۆكچىش ئوچۇق",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"accessibility_status_bar_bluetooth_connected",
+            "value":"كۆكچىش ئۇلاق",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"control_center_complex_toggle_nearlink_bluetooth_title",
+            "value":"ئۇچقۇن ۋە كۆكچىش",
+            "attr":{
+                "priority":"LT"
+            }
+        },
+        {
+            "name":"control_center_complex_toggle_nearlink_title",
+            "value":"ئۇچقۇن",
+            "attr":{
+                "priority":"LT"
+            }
+        },
+        {
+            "name":"control_center_anti_theft_for_toggle",
+            "value":"ئۈلگە ئۈسكۈنە قوغداش ھالىتىدە، بۇ مەشغۇلات يۈرمەيدۇ.",
+            "attr":{
+                "priority":"LT"
+            }
+        }
+
+    ]
+}
