@@ -174,8 +174,10 @@ export default struct UserItem {
       return;
     }
     log.showInfo('resetParam');
-    this.userItemViewOpacity = LockScreenAnimationController.DEFAULT_OPACITY_RATIO;
-    this.userItemViewScale = LockScreenAnimationController.DEFAULT_SCALE_RATIO;
+    // oneir: в открытых исходниках LockScreenAnimationController.DEFAULT_* = 0,
+    // из-за этого после повторной блокировки (F9) аватар и имя были прозрачными и 0x0.
+    this.userItemViewOpacity = OpenCoverAnimationController.DEFAULT_OPACITY;
+    this.userItemViewScale = OpenCoverAnimationController.DEFAULT_SCALE;
     this.userItemViewTranslate = LockScreenAnimationController.DEFAULT_TRANSLATE;
     this.userItemViewBlur = LockScreenAnimationController.DEFAULT_BLUR_RADIUS;
     setTimeout(() => {
