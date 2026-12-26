@@ -156,12 +156,19 @@ struct ThemeHome {
         }
       })
     } else if (name === Constants.SCREEN_SETTING) {
-      ScreenSetting({
-        backAction: () => {
-          this.pageInfos.pop()
-        }
-      })
+      // oneir: DesktopSettingUIExtAbility exists only in phone/pad; on PC use the module's own page
+      DesktopSetting()
     }
+    
+    
+    
+   // else if (name === Constants.SCREEN_SETTING) {
+   //   ScreenSetting({
+   //     backAction: () => {
+   //       this.pageInfos.pop()
+   //     }
+   //   })
+   // }
   }
 
   public async aboutToAppear() {
