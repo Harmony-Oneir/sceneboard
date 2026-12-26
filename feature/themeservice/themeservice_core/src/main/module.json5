@@ -6,7 +6,8 @@
     "srcEntry": "./ets/entry/ThemeServiceStage.ets",
     "deviceTypes": [
       "default",
-      "tablet"
+      "tablet",
+      "2in1"
     ],
     "metadata": [
       {
